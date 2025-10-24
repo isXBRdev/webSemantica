@@ -1,0 +1,504 @@
+/* Damos propiedades */
+body {
+    background-color: #f5f5dc;
+    font-family: 'sans-serif';
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+/* Agregamos imagen de fondo  */
+header {
+    border-bottom: 3px solid black;
+    background-image: url(../Multimedia/Imagenes/encabezado.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-color: bisque;
+    height: 170px;
+}
+
+/* Damos tamaño a la imagen del header */
+header img {
+    height: 100px;
+    border-radius: 30%;
+}
+
+/* Damos forma a imagen inicio sesión */
+.sesion {
+    display: inline-block;
+    align-content: center;
+    height: 50px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background-color: white;
+    border-radius: 100%;
+}
+
+#novedades {
+    background-image: url(../Multimedia/Imagenes/fondo2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: fit-content;
+}
+
+/* Imagen general de fondo. */
+main {
+    background-image: url(../Multimedia/Imagenes/fondo2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
+
+nav {
+    background-color: gray;
+    width: 100%;
+    height: 50px;
+}
+
+/*  Menú navegación interactivo. */
+nav li:hover {
+    background-color: lightgray;
+    transform: scale(1.3);
+    transition: .1s;
+    border-radius: 30px;
+}
+
+/* Acción para disminuir tamaño menú navegación */
+nav li:active {
+    transform: scale(0.5);
+    transition: .01s;
+}
+
+/* Modificamos hipervínculos menú navegación.  */
+nav a {
+    text-decoration: none;
+    color: black;
+    line-height: 50px;
+}
+
+/* Posicionamiento lista no ordenada. */
+nav ul {
+    text-decoration: none;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+}
+
+/* Posicionamiento elemnetos lista */
+nav li {
+    display: flex;
+    list-style: none;
+    justify-content: baseline;
+    padding: 0px 15px;
+}
+
+/* Damos forma a los textos iniciales de las páginas */
+.presentacion {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+    height: max-content;
+}
+
+/* Damos estilo a enlaces antes y después de visitar */
+.presentacion a:link {
+    text-decoration: none;
+    background-color: black;
+    color: lightcoral;
+}
+
+.presentacion a:visited {
+    text-decoration: none;
+    color: blue;
+    background-color: white;
+}
+
+/* Damos forma al contenedor main de una clase concreta */
+main .productos {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Damos forma al contenedor */
+.productos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+/* Definimos color para el elemento concreto */
+.productos h3 {
+    color: black;
+}
+
+/* Definimos tamaño para las imagenes */
+.productos img {
+    height: 240px;
+    width: 272px;
+}
+
+/* Definimos contenedores */
+.palas,
+.ropa,
+.accesorios {
+    background-color: lightgray;
+    border-radius: 50px;
+}
+
+/* Estilo imagenes en diferentes elementos o contenedores */
+article img,
+#contenedor-nove img {
+    height: 300px;
+    width: 340px;
+    text-align: center;
+}
+
+/* Definimos y damos forma hipervínculos clase concreta*/
+.sub {
+    font-size: small;
+    display: inline-flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    text-decoration: none;
+    background-color: white;
+    width: 100px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(23, 188, 194);
+    object-fit: cover;
+}
+
+/* Acción al pasar ratón por encima clase indicada */
+.sub:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.5);
+    transition: .2s;
+}
+
+/* Acción al hacer click en elemento de la clase indicada */
+.sub:active {
+    background-color: yellow;
+    color: green;
+    transform: scale(.7);
+}
+
+/* Ponemos contenedores en linea */
+#contenedor-general {
+    display: flex;
+    flex-direction: row;
+}
+
+/* Ponemos contenido contenedor productos en columna */
+#contenedor-prod {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Estilo contenedores productos */
+.contenedor-nove {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 0 auto;
+    background-color: lightgray;
+    border-radius: 30px;
+    margin: 0px 25px 0px 25px;
+}
+
+/* Estilo texto lista */
+.texto {
+    display: flex;
+    margin: 10px;
+    align-items: center;
+    flex: column;
+}
+
+/* Posición contenedores imagen y texto */
+.contenedor-nove article {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+/* Estilo lista productos */
+.prod {
+    display: flex;
+    flex-direction: column;
+    margin-right: 25px;
+    row-gap: 10px;
+}
+
+/* Estilo contenedor noticias */
+#contenedor-noti {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    background-color: lightgray;
+    color: rgb(32, 29, 29);
+    margin-left: 25px;
+    width: 200vh;
+    height: fit-content;
+    border-radius: 30px;
+    margin: 58px 25px 0px 0px;
+    padding-bottom: 26px;
+}
+
+/* Estilo elementos en todos los archivos */
+h3 {
+    text-align: center;
+    text-decoration: underline;
+    width: 83.4%;
+    color: white;
+}
+
+/* Estilo elemento etiqueta concreta */
+main h3 {
+    width: 100%;
+}
+
+/* Estilo elemento contenedor concreto */
+#contenedor-noti p {
+    padding: 18px 10px;
+    color: black;
+    display: flex;
+    text-transform: uppercase;
+}
+
+/* Estilo elemento contenedor concreto */
+#contenedor-noti a {
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    margin-right: 10px;
+
+}
+
+/* Estilo elemento contenedor concreto */
+#contenedor-noti a {
+    font-size: small;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2px;
+    text-decoration: none;
+}
+
+/* Estilo hipervinculo antes de visitar */
+#contenedor-noti a:link {
+    color: #ab20fd;
+}
+
+/* Estilo hipervinculo despúes de visitar */
+#contenedor-noti a:visited {
+    color: red;
+}
+
+/* Estilo hipervinculo al poner ratón encima */
+#contenedor-noti a:hover {
+    transform: scale(1.1);
+}
+
+/* Estilo etiqueta footer */
+footer {
+    border-top: 3px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    height: 75px;
+}
+
+/* Estilo contenedor formulario */
+.contenedor-formulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Estilo contenido formulario */
+fieldset {
+    margin: 10px;
+    font-weight: bold;
+    background-color: antiquewhite;
+    border-radius: 30px;
+    border: none;
+}
+
+/* Estilo imagen pago */
+#banner {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 500px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo elemento contenedor concreto */
+#banner p {
+    color: white;
+    font-weight: bold;
+    font-size: larger;
+    text-align: center;
+    width: 400px;
+    margin: 25px;
+}
+
+/* Estilo elemento contenedor concreto */
+#banner img {
+    height: 50px;
+    margin-top: 50px;
+}
+
+/* Estilo elemento contenedor concreto */
+#banner a:link {
+    color: white;
+}
+
+/* Estilo hipervinculo al poner ratón encima */
+#banner a:hover {
+    color: red;
+}
+
+/* Damos estilo texto y difuminamos fondo */
+#reglas {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    margin-left: 25px;
+    filter: blur(3px);
+}
+
+/* Alineamos titulos página concreta */
+.intro {
+    text-align: left;
+}
+
+/* Damos estilo a elementos de linea */
+.titulo {
+    list-style: decimal;
+    color: black;
+    text-decoration: underline;
+}
+
+/* Posicionamos imagen pista */
+.pista {
+    position: absolute;
+    right: 15px;
+    top: 200px;
+    height: 300px;
+    width: 400px;
+}
+
+/* Estilo botón para ir al principio de la pantalla */
+.top {
+    background-color: rgba(0, 0, 0, 0.4);
+    position: fixed;
+    bottom: 10px;
+    left: 16px;
+    color: red;
+    height: 50px;
+    width: 150px;
+}
+
+/* Estilo icono flecha arriba */
+.arriba {
+    height: 40px;
+    margin-left: 20px;
+}
+
+/* Estilo texto*/
+.recuerdame {
+    display: flex;
+    justify-content: end;
+    font-size: smaller;
+}
+
+/* Estilo boton envio */
+.envio {
+    display: flex;
+    justify-content: center;
+    gap: 26px 0px;
+}
+
+/* Estilo elemento formulario */
+.asunto {
+    width: 100%;
+    height: 21.33px;
+}
+
+/* Estilo elemento formulario */
+option {
+    background-color: rgba(211, 211, 211, 0.557);
+}
+
+/* Estilo contenedor concreto formulario */
+.input {
+    display: flex;
+    justify-content: space-between;
+    gap: 0px 26px;
+}
+
+/* Estilo contenedor concreto formulario */
+.datos {
+    width: 220px;
+}
+
+/* Estilos tipos de letras importados desde css externo  */
+.barlow-black {
+    font-family: "Barlow", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.barlow-thin {
+    font-family: "Barlow", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.barlow-extralight {
+    font-family: "Barlow", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.barlow-bold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.barlow-semibold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.lato-regular {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
